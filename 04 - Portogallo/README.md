@@ -59,3 +59,7 @@
 ### Fado. Uma casa portuguesa
 
 [![Fado. Uma casa portuguesa](10%20-%20Fado.%20Uma%20casa%20portuguesa.jpg)](10%20-%20Fado.%20Uma%20casa%20portuguesa.jpg)
+
+## Video
+
+- [Fado. Amalia Rodrigues. Coimbra (MP4)](13%20-%20Fado.%20Amalia%20Rodrigues.%20Coimbra.mp4)
